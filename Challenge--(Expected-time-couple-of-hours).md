@@ -8,10 +8,12 @@ Create a branch for your code changes.
 
 **Backend part is already implemented, and you don’t need to worry about it. You get a readymade node server for backend. Make the server up as per the instructions provided.**
 
+<h3>This is how the demo trello board looks like.<h3>
+
 ![alt_text](https://github.com/codewits-solutions/react-kanban/blob/b5837e1857e9973ca712538b05c02252de0b839c/image2.png "image_tooltip")
 
 
-This is how the demo trello board looks like.
+
 
 <h3>What do you have to do?</h3>
 
