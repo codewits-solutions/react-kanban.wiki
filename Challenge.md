@@ -20,7 +20,7 @@ The tech stack this project uses is -
 * [MongoDB](https://github.com/mongodb/mongo)
 * [Passport](https://github.com/jaredhanson/passport)
 
-No need to worry about the backend part, backend part is already implemented, and you don’t need to worry about it. You get a readymade node server for backend. Make the server up as per the instructions provided.
+**No need to worry about the backend part, backend part is already implemented, and you don’t need to worry about it. You get a readymade node server for backend. Make the server up as per the instructions provided.**
 
 
 
