@@ -8,23 +8,6 @@ Create a branch for your code changes.
 
 **Backend part is already implemented, and you don’t need to worry about it. You get a readymade node server for backend. Make the server up as per the instructions provided.**
 
-The tech stack this project uses is - 
-
-
-
-* [React](https://github.com/facebook/react)
-* [Redux](https://github.com/reactjs/redux)
-* [React-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd)
-* [Sass](https://github.com/sass/sass)
-* [Webpack](https://github.com/webpack/webpack)
-* [Babel](https://github.com/babel/babel)
-* [Express](https://github.com/expressjs/express)
-* [MongoDB](https://github.com/mongodb/mongo)
-* [Passport](https://github.com/jaredhanson/passport)
-
-
-
-
 ![alt_text](https://github.com/codewits-solutions/react-kanban/blob/b5837e1857e9973ca712538b05c02252de0b839c/image2.png "image_tooltip")
 
 
@@ -62,3 +45,19 @@ Bonus points -
 1. Unit tests for all.
 2. Well formatted and clean documented code
 3. Clear instructions on how to get it working, if you have any extra dependencies etc.
+
+
+The tech stack this project uses is - 
+
+
+
+* [React](https://github.com/facebook/react)
+* [Redux](https://github.com/reactjs/redux)
+* [React-beautiful-dnd](https://github.com/atlassian/react-beautiful-dnd)
+* [Sass](https://github.com/sass/sass)
+* [Webpack](https://github.com/webpack/webpack)
+* [Babel](https://github.com/babel/babel)
+* [Express](https://github.com/expressjs/express)
+* [MongoDB](https://github.com/mongodb/mongo)
+* [Passport](https://github.com/jaredhanson/passport)
+
