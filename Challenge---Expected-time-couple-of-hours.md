@@ -1,5 +1,5 @@
 
-<h2>React Coding challenge -  Expected time couple of hours</h2>
+<h2>React Coding challenge</h2>
 
 
 Fork this project [https://github.com/codewits-solutions/react-kanban](https://github.com/codewits-solutions/react-kanban)
